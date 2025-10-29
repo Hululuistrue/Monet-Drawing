@@ -149,7 +149,7 @@ export const Socials = () => {
   return (
     <MenuItemLink
       icon={GithubIcon}
-      href="https://github.com/plait-board/drawnix"
+      href="https://github.com/Hululuistrue/Monet-Drawing"
       aria-label="GitHub"
     >
       GitHub
@@ -157,3 +157,4 @@ export const Socials = () => {
   );
 };
 Socials.displayName = 'Socials';
+

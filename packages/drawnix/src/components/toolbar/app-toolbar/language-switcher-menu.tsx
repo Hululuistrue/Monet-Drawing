@@ -27,15 +27,6 @@ export const LanguageSwitcherMenu = () => {
         }}>
           <MenuItem
             onSelect={() => {
-              setLanguage('zh');
-            }}
-            aria-label={t('language.chinese')}
-            selected={language === 'zh'}
-          >
-            {t('language.chinese')}
-          </MenuItem>
-          <MenuItem
-            onSelect={() => {
               setLanguage('en');
             }}
             aria-label={t('language.english')}
@@ -43,23 +34,6 @@ export const LanguageSwitcherMenu = () => {
           >
             {t('language.english')}
           </MenuItem>
-            <MenuItem
-             onSelect={() => {
-              setLanguage('ru');
-            }}
-            aria-label={t('language.russian')}
-            selected={language === 'ru'}
-          >
-            {t('language.russian')}
-          </MenuItem>
-          <MenuItem
-            onSelect={() => {
-              setLanguage('ar');
-            }}
-            aria-label={t('language.arabic')}
-            selected={language === 'ar'}
-          >{t('language.arabic')} 
-            </MenuItem>
         </Menu>
       }
       aria-label={t('language.switcher')}

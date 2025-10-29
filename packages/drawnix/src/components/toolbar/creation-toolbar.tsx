@@ -43,7 +43,7 @@ import {
   useSetPointer,
 } from '../../hooks/use-drawnix';
 import { ExtraToolsButton } from './extra-tools/extra-tools-button';
-import { addImage } from '../../utils/image';
+import { addImage, saveAsImage } from '../../utils/image';
 import { saveAsJSON } from '../../data/json';
 import { useI18n } from '../../i18n';
 import { SHAPES } from '../shape-picker';
@@ -152,6 +152,7 @@ export const CreationToolbar = () => {
   const [freehandOpen, setFreehandOpen] = useState(false);
   const [arrowOpen, setArrowOpen] = useState(false);
   const [shapeOpen, setShapeOpen] = useState(false);
+  const [saveAsOpen, setSaveAsOpen] = useState(false);
   const [lastFreehandButton, setLastFreehandButton] =
     useState<AppToolButtonProps>(
       BUTTONS.find((button) => button.key === PopupKey.freehand)!
@@ -347,17 +348,59 @@ export const CreationToolbar = () => {
           }
           if (button.key === 'save-as') {
             return (
-              <ToolButton
+              <Popover
                 key={index}
-                type="icon"
-                visible={true}
-                icon={button.icon}
-                title={button.titleKey ? t(button.titleKey) : ''}
-                aria-label={button.titleKey ? t(button.titleKey) : ''}
-                onClick={() => {
-                  saveAsJSON(board);
+                open={saveAsOpen}
+                sideOffset={12}
+                onOpenChange={(open) => {
+                  setSaveAsOpen(open);
                 }}
-              />
+              >
+                <PopoverTrigger asChild>
+                  <ToolButton
+                    type="icon"
+                    visible={true}
+                    selected={saveAsOpen}
+                    icon={button.icon}
+                    title={button.titleKey ? t(button.titleKey) : ''}
+                    aria-label={button.titleKey ? t(button.titleKey) : ''}
+                    onPointerDown={() => {
+                      setSaveAsOpen(!saveAsOpen);
+                    }}
+                  />
+                </PopoverTrigger>
+                <PopoverContent container={container}>
+                  <div className="creation-toolbar__save-as-menu">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        saveAsJSON(board);
+                        setSaveAsOpen(false);
+                      }}
+                    >
+                      Monet (.monet)
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        saveAsImage(board, true);
+                        setSaveAsOpen(false);
+                      }}
+                    >
+                      PNG (.png)
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        saveAsImage(board, false);
+                        setSaveAsOpen(false);
+                      }}
+                    >
+                      JPG (.jpg)
+                    </button>
+                  </div>
+                </PopoverContent>
+              </Popover>
             );
           }
           return (
@@ -391,3 +434,4 @@ export const CreationToolbar = () => {
     </Island>
   );
 };
+

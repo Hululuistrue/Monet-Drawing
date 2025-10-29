@@ -13,7 +13,7 @@ export const saveAsImage = (board: PlaitBoard, isTransparent: boolean) => {
     if (image) {
       const ext = isTransparent ? 'png' : 'jpg';
       const pngImage = base64ToBlob(image);
-      const imageName = `drawnix-${new Date().getTime()}.${ext}`;
+      const imageName = `monet-${new Date().getTime()}.${ext}`;
       download(pngImage, imageName);
     }
   });

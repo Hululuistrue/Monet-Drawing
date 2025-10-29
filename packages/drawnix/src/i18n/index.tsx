@@ -15,7 +15,7 @@ const I18nContext = createContext<I18nContextType | undefined>(undefined);
 
 export const I18nProvider: React.FC<I18nProviderProps> = ({
     children,
-    defaultLanguage = 'zh',
+    defaultLanguage = 'en',
 }) => {
 
     const [language, setLanguageState] = useState<Language>(() => {

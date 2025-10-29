@@ -10,4 +10,4 @@ content: |-
   Disallow: /private/
   
   # Sitemap location
-  Sitemap: https://drawnix.com/sitemap.xml
+  Sitemap: https://monetdrawing.space/sitemap.xml
