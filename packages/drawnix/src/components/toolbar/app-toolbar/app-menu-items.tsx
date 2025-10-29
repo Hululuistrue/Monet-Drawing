@@ -1,6 +1,5 @@
 import {
   ExportImageIcon,
-  GithubIcon,
   OpenFileIcon,
   SaveFileIcon,
   TrashIcon,
@@ -16,7 +15,6 @@ import {
 } from '@plait/core';
 import { loadFromJSON, saveAsJSON } from '../../../data/json';
 import MenuItem from '../../menu/menu-item';
-import MenuItemLink from '../../menu/menu-item-link';
 import { saveAsImage } from '../../../utils/image';
 import { useDrawnix } from '../../../hooks/use-drawnix';
 import { useI18n } from '../../../i18n';
@@ -144,17 +142,4 @@ export const CleanBoard = () => {
   );
 };
 CleanBoard.displayName = 'CleanBoard';
-
-export const Socials = () => {
-  return (
-    <MenuItemLink
-      icon={GithubIcon}
-      href="https://github.com/Hululuistrue/Monet-Drawing"
-      aria-label="GitHub"
-    >
-      GitHub
-    </MenuItemLink>
-  );
-};
-Socials.displayName = 'Socials';
 
