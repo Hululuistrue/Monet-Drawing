@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Drawnix } from '@drawnix/drawnix';
+import { Drawnix as MonetDrawing } from '@drawnix/drawnix';
 import { PlaitBoard, PlaitElement, PlaitTheme, Viewport } from '@plait/core';
 import localforage from 'localforage';
 
@@ -12,8 +12,8 @@ type AppValue = {
 const MAIN_BOARD_CONTENT_KEY = 'main_board_content';
 
 localforage.config({
-  name: 'Drawnix',
-  storeName: 'drawnix_store',
+  name: 'Monet-Drawing',
+  storeName: 'monet_drawing_store',
   driver: [localforage.INDEXEDDB, localforage.LOCALSTORAGE],
 });
 
@@ -39,7 +39,7 @@ export function App() {
     loadData();
   }, []);
   return (
-    <Drawnix
+    <MonetDrawing
       value={value.children}
       viewport={value.viewport}
       theme={value.theme}
@@ -62,7 +62,7 @@ export function App() {
         //   addDebugLog(board, value);
         // };
       }}
-    ></Drawnix>
+    ></MonetDrawing>
   );
 }
 

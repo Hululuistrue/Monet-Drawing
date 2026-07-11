@@ -3,18 +3,18 @@
 </p>
 <div align="center">
   <h2>
-    Drawnix is an open-source, all-in-one collaborative whiteboard.
+    Monet-Drawing is an all-in-one collaborative whiteboard.
   <br />
   </h2>
 </div>
 
 ## Feature Overview
 
-- Free, open source, and production ready
+- Free and production ready
 - Mind maps, flowcharts, and freehand sketching
 - Image uploads and asset management
 - Plugin-friendly architecture
-- Export to PNG, JPG, and Drawnix JSON files
+- Export to PNG, JPG, and Monet-Drawing JSON files
 - Automatic saving through browser storage
 - Full editing toolset: undo, redo, copy, paste, and more
 - Infinite canvas with zoom and pan
@@ -23,23 +23,23 @@
 - Mermaid syntax to flowchart conversion
 - Markdown to mind map conversion
 
-## Why “Drawnix”?
+## Why Monet-Drawing?
 
-The name blends “Draw” with “Phoenix”. It reflects the idea that creation is a cycle of reinvention—every stroke is a chance to rise again. Draw Beyond, Rise Above.
+Monet-Drawing is built for fast visual thinking: sketches, diagrams, mind maps, and canvas notes in one browser workspace.
 
 ## Built on Plait
 
-Drawnix is powered by the Plait drawing framework, which also underpins our knowledge base product [PingCode Wiki](https://pingcode.com/product/wiki?utm_source=drawnix). The plugin system embraces multiple UI frameworks (Angular, React) and rich-text editors (currently Slate), allowing teams to ship modular, reusable functionality for new whiteboard scenarios.
+Monet-Drawing is powered by the Plait drawing framework, which also underpins [PingCode Wiki](https://pingcode.com/product/wiki?utm_source=monet-drawing). The plugin system embraces multiple UI frameworks (Angular, React) and rich-text editors (currently Slate), allowing teams to ship modular, reusable functionality for new whiteboard scenarios.
 
 ## Repository Outline
 
 ```
-drawnix/
+monet-drawing/
 ├── apps/
-│   └── web                 # drawnix.com
+│   └── web                 # Monet-Drawing web app
 ├── dist/                   # build artifacts
 ├── packages/
-│   ├── drawnix             # whiteboard application core
+│   ├── drawnix             # Monet-Drawing whiteboard core package
 │   ├── react-board         # React view layer
 │   └── react-text          # text rendering module
 ├── package.json
@@ -58,7 +58,7 @@ npm run start
 ## Docker Image
 
 ```
-docker pull pubuzhixing/drawnix:latest
+docker build -t monet-drawing .
 ```
 
 ## Key Dependencies
@@ -73,4 +73,4 @@ Bug reports, feature ideas, and pull requests are all welcome.
 
 ## License
 
-[MIT License](https://github.com/plait-board/drawnix/blob/master/LICENSE)
+[MIT License](https://github.com/Hululuistrue/Monet-Drawing/blob/main/LICENSE)

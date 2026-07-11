@@ -136,26 +136,39 @@ const arTranslations: Translations = {
     "stroke.dotted": "منقط",
 
     //markdown example
-    //   "markdown.example": "# لقد بدأت\n\n- دعني أرى من تسبب بهذا الخطأ 🕵️ ♂️ 🔍\n  - 😯 💣\n    - اتضح أنه أنا 👈 🎯 💘\n\n- بشكل غير متوقع، لا يعمل؛ لماذا 🚫 ⚙️ ❓\n  - بشكل غير متوقع، أصبح يعمل الآن؛ لماذا؟ 🎢 ✨\n    - 🤯 ⚡ ➡️ 🎉\n\n- ما الذي يمكن تشغيله 🐞 🚀\n  - إذًا لا تلمسه 🛑 ✋\n    - 👾 💥 🏹 🎯\n\n## ولد أم بنت 👶 ❓ 🤷 ♂️ ♀️\n\n### مرحبًا بالعالم 👋 🌍 ✨ 💻\n\n#### واو، مبرمج 🤯 ⌨️ 💡 👩 💻",
-    'markdown.example': `# I have started
+    'markdown.example': `# Product Launch Plan
 
-  - دعني أرى من تسبب بهذا الخطأ  🕵️ ♂️ 🔍
-    - 😯 💣
-      - اتضح أنه أنا 👈 🎯 💘
+- Goals
+  - Explain the product value clearly
+  - Collect the first user feedback
+  - Prepare a repeatable launch process
 
-  - بشكل غير متوقع، لا يعمل؛ لماذا  🚫 ⚙️ ❓
-    - بشكل غير متوقع، أصبح يعمل الآن؛ لماذا؟ 🎢 ✨
-      - 🤯 ⚡ ➡️ 🎉
+- Target Users
+  - Product managers
+  - Designers
+  - Engineering teams
 
-  - ما الذي يمكن تشغيله 🐞 🚀
-    - إذًا لا تلمسه 🛑 ✋
-      - 👾 💥 🏹 🎯
-    
-  ## ولد أم بنت  👶 ❓ 🤷 ♂️ ♀️
+- Core Features
+  - Mind map creation
+  - Flowchart drawing
+  - Freehand sketching
+  - Export to image and JSON
 
-  ### Hello world 👋 🌍 ✨ 💻
+- Timeline
+  - Week 1: polish the landing experience
+  - Week 2: write help content
+  - Week 3: invite beta users
+  - Week 4: publish the first release
 
-  #### Wow, a programmer 🤯 ⌨️ 💡 👩 💻`,
+- Risks
+  - New users may need onboarding
+  - Large files may affect performance
+  - Export formats need compatibility checks
+
+- Success Metrics
+  - Activation rate
+  - Saved boards
+  - User feedback quality`,
 
     // Draw elements text
     "draw.lineText": "نص",

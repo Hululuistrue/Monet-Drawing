@@ -32,7 +32,7 @@ export interface MermaidToDrawnixLibProps {
 }
 
 const MERMAID_EXAMPLE =
-  'flowchart TD\n A[Christmas] -->|Get money| B(Go shopping)\n B --> C{Let me think}\n C -->|One| D[Laptop]\n C -->|Two| E[iPhone]\n C -->|Three| F[Car]';
+  'flowchart TD\n  A([Customer submits request]) --> B[Create support ticket]\n  B --> C{Issue type?}\n  C -->|Bug report| D[Reproduce and diagnose]\n  C -->|Feature request| E[Review product impact]\n  C -->|Account question| F[Verify account details]\n  D --> G[Prepare resolution]\n  E --> H[Add to product backlog]\n  F --> G\n  G --> I[Send response to customer]\n  H --> I\n  I --> J([Close ticket])';
 
 const MermaidToDrawnix = () => {
   const { appState, setAppState } = useDrawnix();

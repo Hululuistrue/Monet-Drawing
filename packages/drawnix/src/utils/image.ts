@@ -4,14 +4,14 @@ import { fileOpen } from '../data/filesystem';
 import { IMAGE_MIME_TYPES } from '../constants';
 import { insertImage } from '../data/image';
 
-export const saveAsImage = (board: PlaitBoard, isTransparent: boolean) => {
+export const saveAsImage = (board: PlaitBoard, isPng: boolean) => {
   const selectedElements = getSelectedElements(board);
   boardToImage(board, {
     elements: selectedElements.length > 0 ? selectedElements : undefined,
-    fillStyle: isTransparent ? 'transparent' : 'white',
+    fillStyle: 'white',
   }).then((image) => {
     if (image) {
-      const ext = isTransparent ? 'png' : 'jpg';
+      const ext = isPng ? 'png' : 'jpg';
       const pngImage = base64ToBlob(image);
       const imageName = `monet-${new Date().getTime()}.${ext}`;
       download(pngImage, imageName);

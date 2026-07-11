@@ -1,6 +1,6 @@
 # Monet-Drawing
 
-Monet-Drawing is an open-source whiteboard that blends mind mapping, flowcharts, freehand sketching, and rapid exporting into a single browser experience. The project is built on top of the Nx toolchain with React 18, TypeScript, and Vite, and ships ready for static hosting.
+Monet-Drawing is a whiteboard that blends mind mapping, flowcharts, freehand sketching, and rapid exporting into a single browser experience. The project is built on top of the Nx toolchain with React 18, TypeScript, and Vite, and ships ready for static hosting.
 
 ## Highlights
 - Mind maps, flowcharts, and freehand drawing on an infinite canvas.
