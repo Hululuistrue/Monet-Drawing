@@ -29,6 +29,13 @@
     --default-icon-size: 1.25rem;
   }
 
+  @media screen and (max-width: 640px) {
+    --lg-button-size: 1.85rem;
+    --lg-icon-size: 0.95rem;
+    --default-button-size: 1.85rem;
+    --default-icon-size: 0.9rem;
+  }
+
   --space-factor: 0.25rem;
   --text-primary-color: var(--color-on-surface);
 

@@ -39,11 +39,22 @@
 
 @media screen and (max-width: 768px) {
   .monet-canvas-intro {
-    padding: 80px 24px 120px;
+    align-items: center;
+    padding: 112px 24px 112px;
 
     h1 {
-      font-size: clamp(42px, 13vw, 68px);
+      font-size: clamp(38px, 12vw, 68px);
       white-space: normal;
+    }
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .monet-canvas-intro {
+    padding: 120px 18px 108px;
+
+    h1 {
+      font-size: clamp(32px, 12vw, 48px);
     }
   }
 }
