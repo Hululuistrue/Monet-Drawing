@@ -563,3 +563,12 @@ export const StraightLineIcon = createIcon(
     </g>
   </svg>
 );
+
+export const GridIcon = createIcon(
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+    <g fill="none" stroke="currentColor" strokeWidth="1.3">
+      <rect x="2" y="2" width="12" height="12" rx="1" />
+      <path d="M6 2v12M10 2v12M2 6h12M2 10h12" />
+    </g>
+  </svg>
+);

@@ -199,6 +199,7 @@ export const CreationToolbar = () => {
               <Popover
                 key={index}
                 open={freehandOpen || checkCurrentPointerIsFreehand(board)}
+                placement="right-start"
                 sideOffset={12}
                 onOpenChange={(open) => {
                   setFreehandOpen(open);
@@ -242,6 +243,7 @@ export const CreationToolbar = () => {
               <Popover
                 key={index}
                 open={shapeOpen}
+                placement="right-start"
                 sideOffset={12}
                 onOpenChange={(open) => {
                   setShapeOpen(open);
@@ -288,6 +290,7 @@ export const CreationToolbar = () => {
               <Popover
                 key={index}
                 open={arrowOpen}
+                placement="right-start"
                 sideOffset={12}
                 onOpenChange={(open) => {
                   setArrowOpen(open);
@@ -351,6 +354,7 @@ export const CreationToolbar = () => {
               <Popover
                 key={index}
                 open={saveAsOpen}
+                placement="right-start"
                 sideOffset={12}
                 onOpenChange={(open) => {
                   setSaveAsOpen(open);

@@ -38,8 +38,8 @@ import { CleanConfirm } from './components/clean-confirm/clean-confirm';
 import { buildTextLinkPlugin } from './plugins/with-text-link';
 import { LinkPopup } from './components/popup/link-popup/link-popup';
 import { I18nProvider } from './i18n';
-import { Tutorial } from './components/tutorial';
 import { LASER_POINTER_CLASS_NAME } from './utils/laser-pointer';
+import { MonetCanvasIntro } from './components/monet-canvas-intro';
 
 export type DrawnixProps = {
   value: PlaitElement[];
@@ -80,6 +80,7 @@ export const Drawnix: React.FC<DrawnixProps> = ({
       pointer: PlaitPointerType.hand,
       isMobile: md.mobile() !== null,
       isPencilMode: false,
+      isGridVisible: true,
       openDialogType: null,
       openCleanConfirm: false,
     };
@@ -118,9 +119,19 @@ export const Drawnix: React.FC<DrawnixProps> = ({
         <div
           className={classNames('drawnix', {
             'drawnix--mobile': appState.isMobile,
+            'drawnix--grid-hidden': !appState.isGridVisible,
           })}
           ref={containerRef}
         >
+          <div className="monet-workbench-header" aria-hidden="true">
+            <div className="monet-brand-mark">M</div>
+            <div className="monet-brand-copy">
+              <span>Monet-Drawing</span>
+              <strong>Studio</strong>
+            </div>
+            <div className="monet-header-rule" />
+            <div className="monet-workbench-chip">Canvas</div>
+          </div>
           <Wrapper
             value={value}
             viewport={viewport}
@@ -141,11 +152,7 @@ export const Drawnix: React.FC<DrawnixProps> = ({
                 afterInit && afterInit(board);
               }}
             >
-              {tutorial &&
-                board &&
-                PlaitBoard.isPointer(board, PlaitPointerType.selection) && (
-                  <Tutorial />
-                )}
+              {tutorial && value.length === 0 && <MonetCanvasIntro />}
             </Board>
             <AppToolbar></AppToolbar>
             <CreationToolbar></CreationToolbar>

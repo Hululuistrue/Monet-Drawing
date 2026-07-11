@@ -2,20 +2,22 @@
 @import "./variables.module.scss";
 
 .drawnix {
-  --focus-highlight-color: #{$oc-blue-2};
+  --ui-font: "Bahnschrift", "Trebuchet MS", "Segoe UI", sans-serif;
+  --brand-font: Georgia, "Times New Roman", serif;
+  --focus-highlight-color: #87d5d1;
   --icon-fill-color: var(--color-on-surface);
-  --island-bg-color: #ffffff;
-  --island-border-color: #eeeeee;
-  --keybinding-color: var(--color-gray-40);
-  --shadow-island: 0 0 16px #00000014;
-  --dialog-border-color: var(--color-gray-20);
-  --button-hover-bg: var(--color-surface-high);
-  --button-active-border: var(--color-brand-active);
-  --link-color: var(--color-primary);
-  --default-button-size: 2rem;
+  --island-bg-color: rgba(255, 255, 255, 0.94);
+  --island-border-color: #17212f;
+  --keybinding-color: #8b93a1;
+  --shadow-island: 7px 7px 0 #17212f1f, 0 14px 40px #1118271a;
+  --dialog-border-color: #c9d5df;
+  --button-hover-bg: #e7f5f3;
+  --button-active-border: #f25f4c;
+  --link-color: #006b6f;
+  --default-button-size: 2.125rem;
   --default-icon-size: 1rem;
-  --lg-button-size: 2.25rem;
-  --lg-icon-size: 1.125rem;
+  --lg-button-size: 2.45rem;
+  --lg-icon-size: 1.1rem;
   --xlg-icon-size: 1.25rem;
   --popup-label-size: 1.25rem;
   --editor-container-padding: 1rem;
@@ -32,50 +34,50 @@
 
   --color-icon-white: #{$oc-white};
 
-  --color-primary: #6698ff;
-  --color-primary-darker: #4a7ee6;    // Lower lightness and saturation
-  --color-primary-darkest: #3366cc;   // Further reduce lightness
-  --color-primary-light: #e6f0ff;     // Increase lightness, reduce saturation
-  --color-primary-light-darker: #cce0ff;  // Slightly darker version of the light tone
-  --color-primary-hover: #80acff;     // Slightly brighter hover state
+  --color-primary: #006b6f;
+  --color-primary-darker: #004c4f;
+  --color-primary-darkest: #123037;
+  --color-primary-light: #d8f1ee;
+  --color-primary-light-darker: #b7dfdc;
+  --color-primary-hover: #0a7f83;
 
   --button-hover-bg: var(--color-surface-high);
   --button-active-bg: var(--color-surface-high);
   --button-active-border: var(--color-brand-active);
   --default-border-color: var(--color-surface-high);
 
-  --color-gray-10: #f5f5f5;
-  --color-gray-20: #ebebeb;
-  --color-gray-30: #d6d6d6;
-  --color-gray-40: #b8b8b8;
-  --color-gray-50: #999999;
-  --color-gray-60: #7a7a7a;
-  --color-gray-70: #5c5c5c;
-  --color-gray-80: #3d3d3d;
-  --color-gray-85: #242424;
-  --color-gray-90: #1e1e1e;
-  --color-gray-100: #121212;
+  --color-gray-10: #f4f7f9;
+  --color-gray-20: #e1e9ef;
+  --color-gray-30: #c9d5df;
+  --color-gray-40: #9aa9b7;
+  --color-gray-50: #71808e;
+  --color-gray-60: #55616e;
+  --color-gray-70: #394554;
+  --color-gray-80: #222d3b;
+  --color-gray-85: #17212f;
+  --color-gray-90: #111827;
+  --color-gray-100: #090d14;
 
   --color-disabled: var(--color-gray-40);
 
-  --color-promo: var(--color-primary);
-  --color-success: #268029;
-  --color-success-lighter: #cafccc;
+  --color-promo: #f25f4c;
+  --color-success: #008f63;
+  --color-success-lighter: #d7f8eb;
 
-  --border-radius-sm: 0.25rem;
-  --border-radius-md: 0.375rem;
-  --border-radius-lg: 0.5rem;
-  --color-surface-high: hsl(220, 100%, 97%);
-  --color-surface-mid: hsl(220 25% 96%);
-  --color-surface-low: hsl(220 25% 94%);
+  --border-radius-sm: 0.125rem;
+  --border-radius-md: 0.25rem;
+  --border-radius-lg: 0.375rem;
+  --color-surface-high: #eef6f5;
+  --color-surface-mid: #f7f9fb;
+  --color-surface-low: #e7edf2;
   --color-surface-lowest: #ffffff;
-  --color-on-surface: #666666;
-  --color-brand-hover: #6698ff;
-  --color-on-primary-container: #6698ff;
-  --color-surface-primary-container: rgba(102, 152, 255, .1);
-  --color-brand-active: #6698ff;
-  --color-border-outline: #767680;
-  --color-border-outline-variant: #c5c5d0;
+  --color-on-surface: #17212f;
+  --color-brand-hover: #0a7f83;
+  --color-on-primary-container: #004c4f;
+  --color-surface-primary-container: rgba(0, 107, 111, .12);
+  --color-brand-active: #f25f4c;
+  --color-border-outline: #17212f;
+  --color-border-outline-variant: #c9d5df;
 
   --default-border-color: var(--color-surface-high);
 }

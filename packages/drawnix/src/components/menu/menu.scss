@@ -23,9 +23,12 @@
 
     .menu-container {
       background-color: var(--island-bg-color);
+      border: 1px solid #17212f;
+      box-shadow: 5px 5px 0 rgba(23, 33, 47, 0.16), 0 14px 32px rgba(17, 24, 39, 0.14);
       max-height: calc(100vh - 150px);
       overflow-y: auto;
       --gap: 2;
+      padding: 6px;
     }
 
     .menu-item-base {
@@ -36,7 +39,7 @@
       color: var(--color-gray-90);
       width: 100%;
       box-sizing: border-box;
-      font-weight: normal;
+      font-weight: 700;
       font-family: inherit;
     }
 
@@ -47,7 +50,7 @@
       height: 2rem;
       margin-top: 4px;
       cursor: pointer;
-      border-radius: var(--border-radius-md);
+      border-radius: var(--border-radius-sm);
 
       @media screen and (min-width: 1921px) {
         height: 2.25rem;
@@ -80,7 +83,8 @@
       }
 
       &:hover {
-        background-color: var(--color-surface-primary-container);
+        background-color: #eef6f5;
+        border-color: rgba(0, 107, 111, 0.2);
         text-decoration: none;
       }
 

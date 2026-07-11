@@ -1,0 +1,49 @@
+.monet-canvas-intro {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  padding: 96px 96px 64px;
+
+  h1 {
+    margin: 0;
+    font-family: "Bahnschrift", "Trebuchet MS", "Segoe UI", sans-serif;
+    font-size: clamp(64px, 7vw, 116px);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0;
+    background: linear-gradient(
+      90deg,
+      #ff5f6d,
+      #ffc371,
+      #47cf73,
+      #00c6ff,
+      #8456ff
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    white-space: nowrap;
+  }
+}
+
+.drawnix:has(.plait-board-container.theme-dark),
+.drawnix:has(.plait-board-container.theme-starry) {
+  .monet-canvas-intro h1 {
+    filter: saturate(1.1) brightness(1.08);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .monet-canvas-intro {
+    padding: 80px 24px 120px;
+
+    h1 {
+      font-size: clamp(42px, 13vw, 68px);
+      white-space: normal;
+    }
+  }
+}

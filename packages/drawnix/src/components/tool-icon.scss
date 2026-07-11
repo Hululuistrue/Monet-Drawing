@@ -45,6 +45,7 @@
     align-items: center;
 
     border-radius: var(--border-radius-md);
+    border: 1px solid transparent;
 
     & + .tool-icon__label {
       margin-inline-start: 0;
@@ -134,5 +135,19 @@
     color: var(--keybinding-color);
     font-family: var(--ui-font);
     user-select: none;
+  }
+
+  .tool-icon:hover .tool-icon__icon,
+  .tool-icon_type_button:hover .tool-icon__icon {
+    background: #e7f5f3;
+    border-color: rgba(0, 107, 111, 0.22);
+  }
+
+  .tool-icon:has(.tool-icon_type_radio:checked) .tool-icon__icon,
+  .tool-icon--selected .tool-icon__icon {
+    background: #d8f1ee;
+    border-color: #006b6f;
+    box-shadow: inset 3px 0 0 #f25f4c;
+    color: #004c4f;
   }
 }
