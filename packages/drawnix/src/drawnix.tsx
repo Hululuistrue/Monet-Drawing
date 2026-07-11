@@ -124,7 +124,9 @@ export const Drawnix: React.FC<DrawnixProps> = ({
           ref={containerRef}
         >
           <div className="monet-workbench-header" aria-hidden="true">
-            <div className="monet-brand-mark">M</div>
+            <div className="monet-brand-mark">
+              <img src="/logo/favicon-32x32.png" alt="" />
+            </div>
             <div className="monet-brand-copy">
               <span>Monet-Drawing</span>
               <strong>Studio</strong>
